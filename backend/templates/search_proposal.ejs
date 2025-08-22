@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Proposal</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', serif;
+            font-size: 12pt;
+            line-height: 1.4;
+            color: #000;
+            margin: 0;
+            padding: 0;
+            background: white;
+        }
+
+        .logo-image {
+            height: 60px;
+            width: auto;
+        }
+
+        .document-header {
+            margin-bottom: -10px;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .date {
+            font-weight: bold;
+        }
+
+        .company-name {
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .greeting {
+            margin-top: 5px;
+        }
+
+        .quote-block {
+            margin: 15px 0;
+        }
+
+        .underlined {
+            text-decoration: underline;
+            margin-bottom: 0px;
+        }
+
+
+        h1 {
+            font-size: 14pt;
+            font-weight: bold;
+            margin: 20px 0 10px 0;
+        }
+
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin: 10px 0;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid #000;
+        }
+
+        th,
+        td {
+            border: 1px solid #000;
+            padding: 4px 8px;
+            text-align: left;
+            vertical-align: top;
+            font-size: 11pt;
+        }
+
+        th {
+            background-color: #f5f5f5;
+            font-weight: bold;
+            font-size: 10pt;
+        }
+
+        .total-row {
+            font-weight: bold;
+        }
+
+
+        .signature-section {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .signature-block {
+            width: 45%;
+        }
+
+
+        .proposal-re {
+            font-weight: bold;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <div class="document-header">
+            <div class="header-content">
+                <div class="company-name">To: <%= companyName %>
+                </div>
+                <div class="date">
+                    <%= date %>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <p class="proposal-re">RE: Proposal to Conduct Trademark Registration “<%= brandName %>” in <%= trademarkClass %> in <%= country %>.</p>
+
+    <div class="greeting">Dear Sir,</div>
+    <div class="quote-block">
+        <p style="margin-top: 0;">Reference to our email, on the above-mentioned subject and we have pleasure in submitting the brief of our
+            proposal as under</p>
+    </div>
+   
+
+    <h4 class="underlined" >Scope of work</h4>
+    <p style="margin-bottom: 0px;">We understand that you would like to search the trademark as per below particulars:</p>
+
+
+    <table>
+
+        <tbody>
+            <tr>
+                <td><strong>Trademark</strong></td>
+                <td style="text-align: center;"><img src="<%= brandLogoBase64  %>" alt="Trademark Logo"
+                        style="height: 150px; width: 150px;" /></td>
+            </tr>
+            <tr>
+                <td><strong>Country</strong></td>
+                <td><%= country %></td>
+            </tr>
+            <tr>
+                <td><strong>Business Activities/Products</strong></td>
+                <td><%= businessActivities %></td>
+            </tr>
+            <tr>
+                <td><strong><%= trademarkClass %></strong></td>
+                <td><%= classDescription %></td>
+            </tr>
+            <tr>
+                <td><strong>Applicant Name/ Company</strong></td>
+                <td><%= applicantName && applicantName.trim() !== '' ? applicantName : companyName %></td>
+            </tr>
+            <tr>
+                <td><strong>Applicant Address</strong></td>
+                <td><%= address %></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="signature-section">
+        <div class="signature-block">
+            <p><strong><%= applicantName %></strong></p>
+            <p><strong>Signatory</strong></p>
+        </div>
+    </div>
+    </div>
+
+
+</body>
+
+</html>

@@ -1,0 +1,648 @@
+[
+    {
+        "country": "UAE",
+        "structureType": "uae",
+        "service": "normal",
+        "search": [
+            {
+                "label": "Trademark Search",
+                "fee": 350
+            },
+            {
+                "label": "Professional fee",
+                "fee": 0
+            },
+            {
+                "timePeriod": "1 Day"
+            }
+        ],
+        "registration": [
+            {
+                "label": "Trademark Application",
+                "fee": 750
+            },
+            {
+                "label": "Gazette Publication",
+                "fee": 750
+            },
+            {
+                "label": "Trademark Certification",
+                "fee": 5000
+            },
+            {
+                "label": "Professional Fee",
+                "fee": 649
+            },
+            {
+                "timePeriod": "4 Months"
+            }
+        ],
+        "total": 7149,
+        "searchPaymentTerm": 350,
+        "registerPaymentTerm": 1748
+    },
+    {
+        "country": "UAE",
+        "structureType": "uae",
+        "service": "vip",
+        "search": [
+            {
+                "label": "Trademark Search",
+                "fee": 350
+            },
+            {
+                "label": "Professional fee",
+                "fee": 0
+            },
+            {
+                "timePeriod": "Within a day"
+            }
+        ],
+        "registration": [
+            {
+                "label": "Trademark Application",
+                "fee": 750
+            },
+            {
+                "label": "Gazette Publication",
+                "fee": 750
+            },
+            {
+                "label": "Trademark Certification",
+                "fee": 5000
+            },
+            {
+                "label": "Professional Fee",
+                "fee": 2000
+            },
+            {
+                "timePeriod": "1.5 - 2 Months"
+            }
+        ],
+        "total": 8500,
+        "searchPaymentTerm": 350,
+        "registerPaymentTerm": 2750
+    },
+    {
+        "country": "KSA",
+        "structureType": "ksa",
+        "service": "normal",
+        "registration": [
+            {
+                "label": "Trademark Application",
+                "fee": 1000
+            },
+            {
+                "label": "Gazette Publication",
+                "fee": 575
+            },
+            {
+                "label": "Trademark Certification",
+                "fee": 5000
+            },
+            {
+                "label": "Professional Fee",
+                "fee": 1924
+            }
+        ],
+        "total": 8499,
+        "timePeriod": "5 - 6 Months",
+        "registerPaymentTerm": 2924
+    },
+    {
+        "country": "GCC",
+        "structureType": "gcc_grouped",
+        "service": "normal",
+        "values": {
+            "data": [
+                {
+                    "Country": "Qatar",
+                    "Search AED": 1500,
+                    "Registration fee in AED": 7250,
+                    "Total AED": 8750,
+                    "Time months": "12 Months"
+                },
+                {
+                    "Country": "Oman",
+                    "Search AED": 920,
+                    "Registration fee in AED": 4000,
+                    "Total AED": 4920,
+                    "Time months": "12 Months"
+                },
+                {
+                    "Country": "Bahrain",
+                    "Search AED": 1470,
+                    "Registration fee in AED": 8200,
+                    "Total AED": 9670,
+                    "Time months": "6 - 8 Months"
+                },
+                {
+                    "Country": "Kuwait",
+                    "Search AED": null,
+                    "Registration fee in AED": 5780,
+                    "Total AED": 5780,
+                    "Time months": "4 - 5 Months"
+                }
+            ],
+            "total": {
+                "Search AED": 3890,
+                "Registration fee in AED": 25230,
+                "Total AED": 29120
+            }
+        }
+    },
+    {
+        "country": "USA",
+        "structureType": "usa",
+        "service": "normal",
+        "fee": 750,
+        "timePeriod": "12 Months",
+        "intentToUse": 400,
+        "paymentTerms": [
+            {"label": "1st Payment", "fee": 750},
+            {"label": "2nd Payment", "fee": 400}
+        ]
+    },
+    {
+        "country": "Qatar",
+        "structureType": "gcc_flat",
+        "service": "normal",
+        "search": 1500,
+        "registration": 7250,
+        "total": 8750,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Oman",
+        "structureType": "gcc_flat",
+        "service": "normal",
+        "search": 920,
+        "registration": 4000,
+        "total": 4920,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Bahrain",
+        "structureType": "gcc_flat",
+        "service": "normal",
+        "search": 1470,
+        "registration": 8200,
+        "total": 9670,
+        "timePeriod": "6 - 8 Months"
+    },
+    {
+        "country": "Kuwait",
+        "structureType": "gcc_flat",
+        "service": "normal",
+        "registration": 5780,
+        "total": 5780,
+        "timePeriod": "4 - 5 Months"
+    },
+    {
+        "country": "EU",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 1499,
+        "timePeriod": "4 Months"
+    },
+    {
+        "countryName": "UK",
+        "structureType": "simple",
+        "fee": 599,
+        "timePeriod": "5 Months"
+    },
+    {
+        "country": "Canada",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 749,
+        "timePeriod": "28 Months"
+    },
+    {
+        "country": "China",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 599,
+        "timePeriod": "11 Months"
+    },
+    {
+        "country": "Australia",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 599,
+        "timePeriod": "7 Months"
+    },
+    {
+        "country": "New Zealand",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 599,
+        "timePeriod": "5 Months"
+    },
+    {
+        "country": "Switzerland",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 999,
+        "timePeriod": "5 Months"
+    },
+    {
+        "country": "France",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 579,
+        "timePeriod": "3.5 Months"
+    },
+    {
+        "country": "Ireland",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 499,
+        "timePeriod": "6 Months"
+    },
+    {
+        "country": "Norway",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 849,
+        "timePeriod": "4 Months"
+    },
+    {
+        "country": "Benelux",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 549,
+        "timePeriod": "3 Months"
+    },
+    {
+        "country": "Japan",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 999,
+        "timePeriod": "8 Months"
+    },
+    {
+        "country": "Singapore",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 599,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Hong Kong",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 599,
+        "timePeriod": "6 Months"
+    },
+    {
+        "country": "Germany",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 699,
+        "timePeriod": "6 Months"
+    },
+    {
+        "country": "Belgium (Benelux)",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 549,
+        "timePeriod": "3 Months"
+    },
+    {
+        "country": "India",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 400,
+        "timePeriod": "6 - 8 Months"
+    },
+    {
+        "country": "Italy",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 649,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "South Korea",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 649,
+        "timePeriod": "7 Months"
+    },
+    {
+        "country": "Spain",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 469,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Egypt",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 950,
+        "timePeriod": "7 Months"
+    },
+    {
+        "country": "Algeria",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 1100,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Morocco",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 1000,
+        "timePeriod": "6 - 8 Months"
+    },
+    {
+        "country": "Turkey",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 700,
+        "timePeriod": "3 Months"
+    },
+    {
+        "country": "Malaysia",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 829,
+        "timePeriod": "10 Months"
+    },
+    {
+        "country": "Jordan",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 2000,
+        "timePeriod": "6 - 8 Months"
+    },
+    {
+        "country": "Russia",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 1200,
+        "timePeriod": "6 - 8 Months"
+    },
+    {
+        "country": "Philippines",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 700,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Taiwan",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 1050,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Brazil",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 860,
+        "timePeriod": "6 - 8 Months"
+    },
+    {
+        "country": "Lebanon",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 1100,
+        "timePeriod": "8 - 12 Months"
+    },
+    {
+        "country": "Pakistan",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 799,
+        "timePeriod": "24 Months"
+    },
+    {
+        "country": "Kazakhstan",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 1200,
+        "timePeriod": "24 Months"
+    },
+    {
+        "country": "Indonesia",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 750,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Bangladesh",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 999,
+        "timePeriod": "6 - 8 Months"
+    },
+    {
+        "country": "South Africa",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 750,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Tunisia",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 1050,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "OAPI",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 1660,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Romania",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 1020,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Tajikistan",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 1820,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Ukraine",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 710,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Uzbekistan",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 3500,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Argentina",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 800,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Bolivia",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 1900,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Chile",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 1500,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Ecuador",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 900,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Israel",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 1500,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Paraguay",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 1600,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Peru",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 800,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Venezuela",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 2800,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Nigeria",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 1500,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Uganda",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 6000,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Vietnam",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 750,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Kenya",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 1750,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Colombia",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 3306,
+        "timePeriod": "12 - 24 Months"
+    },
+    {
+        "country": "Armenia",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 1300,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Azerbaijan",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 1100,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Georgia",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 1100,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Kyrgyzstan",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 1100,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Moldova",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 2000,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Turkmenistan",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 1750,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Portugal",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 1050,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Djibouti",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 2500,
+        "timePeriod": "12 Months"
+    },
+    {
+        "country": "Aripo",
+        "structureType": "simple",
+        "service": "normal",
+        "fee": 6000,
+        "timePeriod": "12 Months"
+    }
+]

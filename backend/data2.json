@@ -1,0 +1,623 @@
+[
+    {
+        "structure": "uae",
+        "service": "normal",
+        "search": [
+            {
+                "label": "Trademark Search",
+                "fee": 350
+            },
+            {
+                "label": "Professional fee",
+                "fee": 0
+            },
+            {
+                "timePeriod": "1 Day"
+            }
+        ],
+        "registration": [
+            {
+                "label": "Trademark Application",
+                "fee": 750
+            },
+            {
+                "label": "Gazette Publication",
+                "fee": 750
+            },
+            {
+                "label": "Trademark Certification",
+                "fee": 5000
+            },
+            {
+                "label": "Professional Fee",
+                "fee": 649
+            },
+            {
+                "timePeriod": "4 Months"
+            }
+        ],
+        "total": 7149,
+        "searchPaymentTerm": 350,
+        "registerPaymentTerm": 1748
+    },
+    {
+        "structure": "uae",
+        "service": "vip",
+        "search": [
+            {
+                "label": "Trademark Search",
+                "fee": 350
+            },
+            {
+                "label": "Professional fee",
+                "fee": 0
+            },
+            {
+                "timePeriod": "Within a day"
+            }
+        ],
+        "registration": [
+            {
+                "label": "Trademark Application",
+                "fee": 750
+            },
+            {
+                "label": "Gazette Publication",
+                "fee": 750
+            },
+            {
+                "label": "Trademark Certification",
+                "fee": 5000
+            },
+            {
+                "label": "Professional Fee",
+                "fee": 2000
+            },
+            {
+                "timePeriod": "1.5 - 2 Months"
+            }
+        ],
+        "total": 8500,
+        "searchPaymentTerm": 350,
+        "registerPaymentTerm": 2750
+    },
+    {
+        "structure": "ksa",
+        "service": "normal",
+        "registration": [
+            {
+                "label": "Trademark Application",
+                "fee": 1000
+            },
+            {
+                "label": "Gazette Publication",
+                "fee": 575
+            },
+            {
+                "label": "Trademark Certification",
+                "fee": 5000
+            },
+            {
+                "label": "Professional Fee",
+                "fee": 1924
+            }
+        ],
+        "total": 8499,
+        "timePeriod": "5 - 6 Months",
+        "registerPaymentTerm": 2924
+    },
+    {
+        "structure": "gcc_grouped",
+        "service": "normal",
+        "values": {
+            "data": [
+                {
+                    "Country": "Qatar",
+                    "Search AED": 1500,
+                    "Registration fee in AED": 7250,
+                    "Total AED": 8750,
+                    "Time months": "12 Months"
+                },
+                {
+                    "Country": "Oman",
+                    "Search AED": 920,
+                    "Registration fee in AED": 4000,
+                    "Total AED": 4920,
+                    "Time months": "12 Months"
+                },
+                {
+                    "Country": "Bahrain",
+                    "Search AED": 1470,
+                    "Registration fee in AED": 8200,
+                    "Total AED": 9670,
+                    "Time months": "6 - 8 Months"
+                },
+                {
+                    "Country": "Kuwait",
+                    "Search AED": null,
+                    "Registration fee in AED": 5780,
+                    "Total AED": 5780,
+                    "Time months": "4 - 5 Months"
+                }
+            ],
+            "total": {
+                "Search AED": 3890,
+                "Registration fee in AED": 25230,
+                "Total AED": 29120
+            }
+        }
+    },
+    {
+        "structure": "usa",
+        "service": "normal",
+        "fee": 750,
+        "timePeriod": "12 Months",
+        "intentToUse": 400,
+        "paymentTerms": [
+            {
+                "label": "1st Payment",
+                "fee": 750
+            },
+            {
+                "label": "2nd Payment",
+                "fee": 400
+            }
+        ]
+    },
+    {
+        "structure": "gcc_flat",
+        "service": "normal",
+        "search": 1500,
+        "registration": 7250,
+        "total": 8750,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "gcc_flat",
+        "service": "normal",
+        "search": 920,
+        "registration": 4000,
+        "total": 4920,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "gcc_flat",
+        "service": "normal",
+        "search": 1470,
+        "registration": 8200,
+        "total": 9670,
+        "timePeriod": "6 - 8 Months"
+    },
+    {
+        "structure": "gcc_flat",
+        "service": "normal",
+        "registration": 5780,
+        "total": 5780,
+        "timePeriod": "4 - 5 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 1499,
+        "timePeriod": "4 Months"
+    },
+    {
+        "structure": "simple",
+        "fee": 599,
+        "timePeriod": "5 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 749,
+        "timePeriod": "28 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 599,
+        "timePeriod": "11 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 599,
+        "timePeriod": "7 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 599,
+        "timePeriod": "5 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 999,
+        "timePeriod": "5 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 579,
+        "timePeriod": "3.5 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 499,
+        "timePeriod": "6 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 849,
+        "timePeriod": "4 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 549,
+        "timePeriod": "3 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 999,
+        "timePeriod": "8 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 599,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 599,
+        "timePeriod": "6 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 699,
+        "timePeriod": "6 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 549,
+        "timePeriod": "3 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 400,
+        "timePeriod": "6 - 8 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 649,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 649,
+        "timePeriod": "7 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 469,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 950,
+        "timePeriod": "7 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 1100,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 1000,
+        "timePeriod": "6 - 8 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 700,
+        "timePeriod": "3 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 829,
+        "timePeriod": "10 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 2000,
+        "timePeriod": "6 - 8 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 1200,
+        "timePeriod": "6 - 8 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 700,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 1050,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 860,
+        "timePeriod": "6 - 8 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 1100,
+        "timePeriod": "8 - 12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 799,
+        "timePeriod": "24 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 1200,
+        "timePeriod": "24 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 750,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 999,
+        "timePeriod": "6 - 8 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 750,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 1050,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 1660,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 1020,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 1820,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 710,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 3500,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 800,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 1900,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 1500,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 900,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 1500,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 1600,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 800,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 2800,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 1500,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 6000,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 750,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 1750,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 3306,
+        "timePeriod": "12 - 24 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 1300,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 1100,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 1100,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 1100,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 2000,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 1750,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 1050,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 2500,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "simple",
+        "service": "normal",
+        "fee": 6000,
+        "timePeriod": "12 Months"
+    },
+    {
+        "structure": "modification",
+        "priceBreakdown": [
+            {
+                "label": "Modification Fee",
+                "fee": 4000,
+                "timeFrame": " 2 - 3 Months"
+            }
+        ]
+    },
+    {
+        "structure": "renewal",
+        "priceBreakdown": [
+            {
+                "label": "Trademark Registration Renewal",
+                "fee": 6549,
+                "timeFrame": "1 month 5 days"
+            },
+            {
+                "label": "Professional Fee",
+                "fee": 649.0,
+                "timeFrame": null
+            }
+        ],
+        "total": 7198.0
+    },
+    {
+        "structure": "transfer",
+        "fees": [
+            {
+                "subject": "Government Fee",
+                "amount": 2250,
+                "timeline": "1 to 6 Months"
+            },
+            {
+                "subject": "Professional Fee",
+                "amount": 2000,
+                "timeline": null
+            }
+        ],
+        "total": 4250
+    }
+]

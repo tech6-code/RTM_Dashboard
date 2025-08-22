@@ -1,0 +1,182 @@
+[
+  {
+    "className": "Class 1",
+    "classDescription": "Chemical used in industry, science, photography, agriculture, horticulture and forestry, unprocessed plastics, chemical substances for preserving foodstuffs"
+  },
+  {
+    "className": "Class 2",
+    "classDescription": "Paints, varnishes, preservatives against rust and against deterioration of wood, colorants, metals in foil and powder form for painters, decorators, printers and artists"
+  },
+  {
+    "className": "Class 3",
+    "classDescription": "Bleaching preparations and substances for laundry use, cleaning, polishing, abrasive preparations, soaps, perfumery, essential oils, cosmetics, hair lotions"
+  },
+  {
+    "className": "Class 4",
+    "classDescription": "Industrial oils and greases, lubricants, dust absorbing, wetting and binding compositions, fuels (including motor spirit) and illuminants, candles, wicks"
+  },
+  {
+    "className": "Class 5",
+    "classDescription": "Pharmaceutical, veterinary and sanitary preparations, dietetic substances adapted for medical use, food for babies, disinfectants, fungicides, herbicides"
+  },
+  {
+    "className": "Class 6",
+    "classDescription": "Common metals and their alloys, metal building materials, small items of metal hardware, pipes and tubes of metal, goods of metal not included in other classes"
+  },
+  {
+    "className": "Class 7",
+    "classDescription": "Machines and machine tools, machine coupling and transmission components, agricultural implements other than hand-operated, incubators for eggs"
+  },
+  {
+    "className": "Class 8",
+    "classDescription": "Hand tools and implements (hand-operated), cutlery, side arms, razors"
+  },
+  {
+    "className": "Class 9",
+    "classDescription": "Scientific, electric, photographicl, measuring, apparatus for recording, transmission or reproduction of sound or images, data processing equipment and computers"
+  },
+  {
+    "className": "Class 10",
+    "classDescription": "Surgical, medical, dental and veterinary apparatus and instruments, artificial limbs, eyes and teeth, orthopaedic articles, suture materials"
+  },
+  {
+    "className": "Class 11",
+    "classDescription": "Apparatus for lighting, heating, steam generating, cooking, refrigerating, drying ventilating, water supply and sanitary purposes"
+  },
+  {
+    "className": "Class 12",
+    "classDescription": "Vehicles, apparatus for locomotion by land, air or water"
+  },
+  {
+    "className": "Class 13",
+    "classDescription": "Firearms, ammunition and projectiles, explosives, fire works"
+  },
+  {
+    "className": "Class 14",
+    "classDescription": "Precious metals and their alloys and goods in precious metals, jewellery, precious stones, horological and other chronometric instruments"
+  },
+  {
+    "className": "Class 15",
+    "classDescription": "Musical instruments"
+  },
+  {
+    "className": "Class 16",
+    "classDescription": "Paper, cardboard and goods made from these materials, printed matter, stationery, brushes, typewriters and office requisites, plastic materials for packaging"
+  },
+  {
+    "className": "Class 17",
+    "classDescription": "Rubber, asbestos, mica and goods made from these materials, plastics in extruded form for use in manufacture, packing, stopping and insulating materials, flexible pipes"
+  },
+  {
+    "className": "Class 18",
+    "classDescription": "Leather and imitations of leathe, animal skins, hides, trunks and travelling bags, umbrellas, parasols and walking sticks, whips, harness and saddlery"
+  },
+  {
+    "className": "Class 19",
+    "classDescription": "Building materials, (non-metallic), non-metallic rigid pipes for building, asphalt, pitch and bitumen, non-metallic transportable buildings, monuments, not of metal"
+  },
+  {
+    "className": "Class 20",
+    "classDescription": "Furniture, mirrors, picture frames, goods of wood, cork, reed, cane, wicker, horn, bone, ivory, whalebone, shell, amber, mother- of-pearl, meerschaum or of plastics"
+  },
+  {
+    "className": "Class 21",
+    "classDescription": "Household or kitchen utensils and containers, combs and sponges, articles for cleaning purposes, unworked or semi-worked glass, glassware and earthenware"
+  },
+  {
+    "className": "Class 22",
+    "classDescription": "Ropes, string, nets, tents, awnings, tarpaulins, sails, sacks and bags, padding and stuffing materials(except of rubber or plastics), raw fibrous textile materials"
+  },
+  {
+    "className": "Class 23",
+    "classDescription": "Yarns and threads, for textile use"
+  },
+  {
+    "className": "Class 24",
+    "classDescription": "Textiles and textile goods, not included in other classes, bed and table covers"
+  },
+  {
+    "className": "Class 25",
+    "classDescription": "Clothing, footwear, headgear"
+  },
+  {
+    "className": "Class 26",
+    "classDescription": "Lace and embroidery, ribbons and braid, buttons, hooks and eyes, pins and needles, artificial flowers"
+  },
+  {
+    "className": "Class 27",
+    "classDescription": "Carpets, rugs, mats and matting, linoleum and other materials for covering existing floors, wall hangings(non-textile)"
+  },
+  {
+    "className": "Class 28",
+    "classDescription": "Games and playthings, gymnastic and sporting articles not included in other classes, decorations for Christmas trees"
+  },
+  {
+    "className": "Class 29",
+    "classDescription": "Meat, fish, poultry and game, meat extracts, preserved, dried and cooked fruits and vegetables, jams, fruit sauces, eggs, milk and milk products, edible oils and fats"
+  },
+  {
+    "className": "Class 30",
+    "classDescription": "Coffee, tea, cocoa, sugar, rice, tapioca, sago, bread, pastry and confectionery, ices, honey, treacle, yeast, baking powder, salt, mustard, vinegar, spices, ice"
+  },
+  {
+    "className": "Class 31",
+    "classDescription": "Agricultural, horticultural and forestry products and grains, live animals, fresh fruits and vegetables, seeds, natural plants and flowers, foodstuffs for animals, malt"
+  },
+  {
+    "className": "Class 32",
+    "classDescription": "Beers, mineral and aerated waters, and other non-alcoholic drinks, fruit drinks and fruit juices, syrups and other preparations for making beverages"
+  },
+  {
+    "className": "Class 33",
+    "classDescription": "Alcoholic beverages(except beers)"
+  },
+  {
+    "className": "Class 34",
+    "classDescription": "Tobacco, smokers' articles, matches"
+  },
+  {
+    "className": "Class 35",
+    "classDescription": "Advertising, business management, business administration, office functions"
+  },
+  {
+    "className": "Class 36",
+    "classDescription": "Insurance, financial affairs, monetary affairs, real estate affairs"
+  },
+  {
+    "className": "Class 37",
+    "classDescription": "Building construction, repair, installation services"
+  },
+  {
+    "className": "Class 38",
+    "classDescription": "Telecommunications"
+  },
+  {
+    "className": "Class 39",
+    "classDescription": "Transport, packaging and storage of goods, travel arrangement"
+  },
+  {
+    "className": "Class 40",
+    "classDescription": "Treatment of materials"
+  },
+  {
+    "className": "Class 41",
+    "classDescription": "Education, providing of training, entertainment, sporting and cultural activities"
+  },
+  {
+    "className": "Class 42",
+    "classDescription": "Scientific, design and technological services, industrial analysis and research services, design and development of computer hardware and software"
+  },
+  {
+    "className": "Class 43",
+    "classDescription": "Services for providing food and drink, temporary accommodation"
+  },
+  {
+    "className": "Class 44",
+    "classDescription": "Medical services, veterinary services, hygienic and beauty care for human beings or animals, agriculture, horticulture and forestry services"
+  },
+  {
+    "className": "Class 45",
+    "classDescription": "Legal services, security services for the protection of property and individuals, personal and social services rendered by others to meet the needs of individuals"
+  }
+]

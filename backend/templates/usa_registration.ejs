@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trademark Registration</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', serif;
+            font-size: 12pt;
+            line-height: 1.4;
+            color: #000;
+            margin: 0;
+            padding: 0;
+            background: white;
+        }
+
+        .logo-image {
+            height: 60px;
+            width: auto;
+        }
+
+        .document-header {
+            margin-bottom: 20px;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .date {
+            font-weight: bold;
+        }
+
+        .company-name {
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .greeting {
+            margin-bottom: 15px;
+        }
+
+        .quote-block {
+            margin: 15px 0;
+        }
+
+        .underlined {
+            text-decoration: underline;
+        }
+
+        .highlighted {
+            background-color: yellow;
+            font-weight: bold;
+            display: inline;
+        }
+
+        h1 {
+            font-size: 14pt;
+            font-weight: bold;
+            margin: 20px 0 10px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid #000;
+        }
+
+        th,
+        td {
+            border: 1px solid #000;
+            padding: 4px 8px;
+            text-align: left;
+            vertical-align: top;
+            font-size: 10pt;
+        }
+
+        th {
+            background-color: #f5f5f5;
+            font-weight: bold;
+            font-size: 10pt;
+        }
+
+        .total-row {
+            font-weight: bold;
+        }
+
+        .grand-total {
+            font-weight: bold;
+            font-size: 10pt;
+            margin: 15px 0;
+        }
+
+        .requirements {
+            margin: 15px 0;
+        }
+
+        .requirements ol {
+            padding-left: 20px;
+        }
+
+        .validity-section {
+            margin: 20px 0;
+        }
+
+        .signature-section {
+            margin-top: 40px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .signature-block {
+            width: 45%;
+        }
+
+
+        .note {
+            font-style: italic;
+            margin: 10px 0;
+        }
+
+        .refund-policy {
+            font-weight: bold;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <div class="document-header">
+            <div class="header-content">
+                <div class="company-name"> To: <%= companyName %>
+                </div>
+                <div class="date">
+                    <%= date %>
+                </div>
+            </div>
+        </div>
+        <div class="greeting">Greetings.</div>
+    </div>
+
+
+    <div class="quote-block">
+        <p>Thank you for your inquiry and are glad to assist you with Trademark Registration in the following Countries
+            .Reference to our Conversation, we are pleased to forward the quotation again, mentioned below are the Cost,
+            Documents required, and Process Time for Trademark registration.</p>
+
+        <p><span class="underlined">Trademark Search:</span></p>
+
+        <p>Trademark search is not a mandatory requirement of filing a trademark application, but it is highly advisable
+            to conduct the search of a trademark before filing the trademark application and check the availability of
+            the trademark with the Trademark Office.</p>
+    </div>
+
+    <div class="requirements">
+        <p class="underlined">Requirement</p>
+        <ol>
+            <li>Trademark logo/word in JPEG Format</li>
+            <li>International Class</li>
+        </ol>
+    </div>
+
+    <h4>1. Cost for Trademark Registration: <%= trademarkNumber %> Trademark in <%= classNumber %> Class</h4>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Country</th>
+                <th>Registration (USD)</th>
+                <th>Time(months)</th>
+                <th>Intent To Use (USD)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>
+                    <%= country%>
+                </td>
+                <td>
+                    <%= registrationData.find(item=> item.label === 'Trademark Application')?.fee || 0 %>
+                </td>
+                <td>
+                    <%= timePeriod %>
+                </td>
+                <td>
+                    <%= registrationData.find(item=> item.label === 'Intent to Use')?.fee > 0
+                        ? registrationData.find(item => item.label === 'Intent to Use').fee
+                        : '-' %>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <% const appFee=registrationData.find(item=> item.label === 'Trademark Application')?.fee || 0;
+        %>
+
+        <% if (intentToUseFee> 0) { %>
+            <p class="highlighted">Total Cost for <%= trademarkNumber %> Trademark in <%= classNumber %> class in
+                        Trademark
+                        Registration in <%=country%> :
+                            <%= appFee %> x <%= trademarkNumber %> x <%= classNumber %> + <%= intentToUseFee %> x <%=
+                                                trademarkNumber %> x <%= classNumber %> = <%= appFee * trademarkNumber *
+                                                        classNumber + intentToUseFee * trademarkNumber * classNumber %>
+                                                        USD
+            </p>
+        <% } else { %>
+
+                <p class="highlighted">Total Cost for <%= trademarkNumber %> Trademark in <%= classNumber %> class in
+                            Trademark
+                            Registration in <%=country%> :
+                                <%= appFee %> x <%= trademarkNumber %> x <%= classNumber %>  = <%= appFee *
+                                                            trademarkNumber * classNumber  %> USD
+                </p>
+        <% } %>
+
+                    <p>*Intend to use - currently not using TM and planning to use in future</p>
+
+
+                    <div class="quote-block">
+                        <p>(The above mentioned amount is exclusive of 5% VAT and <strong>Exclusive</strong> Search)</p>
+
+                        <!-- <p class="highlighted">Payment terms:</p> <br /> -->
+                        
+                        <% if (intentToUseFee > 0) { %>
+                            <p>1st payment- <%= paymentTermsFee[0]['fee'] * trademarkNumber * classNumber %> USD </p>
+                            <p>2nd payment - <%= paymentTermsFee[1]['fee'] * trademarkNumber * classNumber %> USD</p>
+                        <% } else { %>
+                            <p>Payment terms - <%= paymentTermsFee[0]['fee'] * trademarkNumber * classNumber %> USD (Advance) </p>
+                        <% } %> 
+
+
+                                <!-- <p class="grand-total highlighted">GRAND TOTAL= AED 7499</p> -->
+
+                                <p>Please note that the given cost is applicable under the normal circumstances of the
+                                    application,
+                                    hence
+                                    the cost for rejections, oppositions, appeal, hearing session, and office actions is
+                                    not
+                                    included, and
+                                    it depends on the nature of work. In case of any modification/technical inspection
+                                    from IP
+                                    office the
+                                    timeline varies.</p>
+
+                                <p class="refund-policy">Refund Policy: Professional fees are not refundable in any case
+                                </p>
+                    </div>
+
+                    <div class="requirements">
+                        <p><strong><span class="underlined">Required documents</span>:</strong></p>
+                        <ol>
+                            <li>Trademark in PDF file</li>
+                            <li>Scanned Passport copy of Authorized Signatory</li>
+                            <li>Residential Address</li>
+                        </ol>
+                    </div>
+
+                    <div class="validity-section">
+                        <h4>The validity of the trademark/Logo: The trademark certificate is valid for 10 years as of
+                            the filing
+                            date.
+                        </h4>
+                    </div>
+
+                    <div class="quote-block">
+                        <p>We hope that the above meets your requirements and we look forward to hearing from you soon
+                            as to the
+                            matter.
+                            In the meantime, please let us know if further information or assistance is required.
+                        </p>
+
+                    </div>
+
+                    <div class="signature-section">
+                        <div class="signature-block">
+                            <p>Signed and on behalf of</p>
+                            <p><strong>
+                                    <%= companyName %>
+                                </strong></p>
+                            <div class="signature-line">By:</div>
+                            <div class="signature-line">Name: </div>
+                            <div class="signature-line">Title: Signatory</div>
+                            <div class="signature-line">Date:</div>
+                        </div>
+
+                        <div class="signature-block">
+                            <p>Signed and on behalf of</p>
+                            <p><strong>Right Intellectual Property LLC FZ</strong></p>
+                            <div class="signature-line">By: </div>
+                            <div class="signature-line">Name: Mr. Selvam</div>
+                            <div class="signature-line">Title: Director</div>
+                            <div class="signature-line">Date:</div>
+                        </div>
+                    </div>
+                    </div>
+
+
+</body>
+
+</html>

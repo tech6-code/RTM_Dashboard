@@ -1,0 +1,8 @@
+{
+    "countryName": "UAE",
+    "priceBreakdown": [
+        {"label": "Trademark Registration Renewal", "fee": 6549, "timeFrame": "1 month 5 days"},
+        {"label": "Professional Fee", "fee": 649.0, "timeFrame": null}
+    ],
+    "total": 7198.0
+}
